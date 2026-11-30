@@ -12,7 +12,7 @@ cask "peek" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Peek.app"
 

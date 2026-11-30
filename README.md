@@ -3,6 +3,7 @@
 Homebrew casks by Nils Fischer.
 
 ```sh
+brew trust --cask nils-fischer/tap/peek   # Homebrew 7 loads casks from other taps only when trusted
 brew install --cask nils-fischer/tap/peek
 ```
 
